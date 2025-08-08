@@ -23,8 +23,8 @@
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    gap: 10px; /* Espacio entre cajas */
-    padding: 10px; /* Espacio interno */
+    gap: 15px; 
+    padding: 15px; 
 }
 .sub-content {
     height: 200px;
